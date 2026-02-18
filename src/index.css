@@ -1,0 +1,68 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ROOT */
+:root {
+  --primary: #4ea8ff;
+  --dark-bg: #0f172a;
+  --card-bg: #1e293b;
+  --text-light: rgba(255,255,255,0.9);
+  --text-muted: rgba(255,255,255,0.6);
+}
+
+/* GLOBAL */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--dark-bg);
+}
+
+body {
+  overflow-x: hidden;
+  display: block;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text-light);
+  scroll-behavior: smooth;
+}
+
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: var(--primary);
+  transition: 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* BUTTON BASE */
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* Scrollbar (optional but cool) */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
